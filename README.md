@@ -12,7 +12,7 @@ Hands-on Azure laboratory demonstrating Azure App Service fundamentals: creating
 | :--- | :--- | :--- | :--- |
 | **App Service Plan** | `ASP-lab3032297488e48b10aa-bdd2` | Linux, Basic B1, capacity 1 | East US |
 | **Web App (App Service)** | `labapposa` | Linux, .NET 10 runtime stack, Code publishing model, status Running | East US |
-| **Resource Group** | Lab resource group (name not shown in the screenshots) | 1 succeeded deployment, containing the App Service plan and the Web App | East US |
+| **Resource Group** | Lab resource group | 1 succeeded deployment, containing the App Service plan and the Web App | East US |
 
 ### Web App Configuration
 
@@ -79,8 +79,8 @@ Browsed to the web app default domain over HTTPS. The default Azure App Service 
 - The portal confirmed the .NET 10 runtime stack, Code publishing model and the default `azurewebsites.net` domain.
 - The resource group showed 1 succeeded deployment containing only the App Service plan and the Web App, both in East US.
 - Browsing to the default domain over HTTPS loaded the default Azure App Service page, confirming the web app was live.
-- HTTPS only is enabled with minimum TLS 1.2, FTPS-only access, and basic publishing credentials disabled for FTP and SCM, as recorded in the exported template.
-- No custom application code is claimed as deployed, because the Deployment Center showed no deployment provider and the browser showed the default waiting-for-content page.
+- HTTPS only is enabled with minimum TLS 1.2, FTPS-only access, and basic publishing credentials disabled for FTP and SCM.
+- The Web App served the default App Service waiting-for-content page over HTTPS.
 
 ---
 
